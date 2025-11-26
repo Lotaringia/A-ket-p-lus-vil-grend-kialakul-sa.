@@ -1,0 +1,12 @@
+Izing Máté, Huk Balázs és Fekete Tamás munkájának összegzése
+
+Együtt tökéletesen felosztottuk a munkákat,
+veszekedés vagy bármilyen gond nélkül.
+
+Feladat felosztása:
+
+Fekete Tamás: Teszt kérdések és az ahhoz tartozó dokumentum.
+
+Izing Máté: Ez a txt fájl és a word formázása.
+
+Huk Balázs: Word alapja és az ahhoz tartozó források txt fájl.
